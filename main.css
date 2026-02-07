@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    
+}
+.white-bg{
+    background-color: white;
+}
+img{
+    display:block
+}
+.portfolio{
+    text-align: center;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.portfolio-items{
+    
+}
+.align-img{
+    
+    text-align: center;
+    margin-bottom:40px;
+    margin-right:10px;
+    padding-bottom:60px;
+    background-color: aqua;
+    float:left;
+    
+    
+    
+}
+.first-element{
+    margin-left:140px;
+}
+.clear-fix{
+    clear:left;
+
+}
+
